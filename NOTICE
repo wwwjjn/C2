@@ -1,0 +1,24 @@
+C2 video token compression
+
+Parts of this project are adapted from FlashVID, which is distributed under
+the MIT License:
+https://github.com/Fanziyang-v/FlashVID
+
+The evaluation integration under lmms-eval/ is based on LMMs-Eval. Its
+upstream source is distributed under the MIT License:
+https://github.com/EvolvingLMMs-Lab/lmms-eval
+
+The LLaVA runtime under llava/ is based on LLaVA-NeXT, which is distributed
+under the Apache License 2.0:
+https://github.com/LLaVA-VL/LLaVA-NeXT
+
+The LLaVA runtime is included in the C2 Python package. The local lmms-eval
+tree is installed as an editable dependency when using uv.
+
+The example clip at assets/5wLv3pCqZ9o.mp4 is a Video-MME sample and is not
+covered by the C2 MIT License. The original media terms continue to apply:
+https://github.com/MME-Benchmarks/Video-MME
+https://www.youtube.com/watch?v=5wLv3pCqZ9o
+
+Model weights and benchmark datasets are not otherwise distributed; their own
+licenses and access terms continue to apply.
