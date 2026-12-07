@@ -1,4 +1,4 @@
-# C²: Content-Aware Token Compression for Efficient Video LLMs(AAAI 2027)
+# C²: Content-Aware Token Compression for Efficient Video LLMs (AAAI 2027)
 
 <div align="center">
   <img src="https://img.shields.io/badge/Paper-Coming%20Soon-8D1B12.svg" alt="Paper: coming soon">
