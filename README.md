@@ -208,11 +208,14 @@ vision-encoder exit to the language-model entry.
 | HoliTom | 3.0 | 618.7 | 58.4 | 70.4 | 751.5 | 24.8 |
 | FlashVID | 3.5 | 618.7 | 61.1 | 67.2 | 751.0 | 24.7 |
 | UniComp | 3.5 | 612.3 | 136.5 | 66.1 | 819.5 | 20.4 |
-| **C² (Ours)** | 3.5 | 601.8 | **15.1** | **61.3** | **682.0** | **18.9** |
+| C² (Ours) | 3.5 | 601.8 | 92.5 | 65.5 | 764.1 | 19.5 |
+| **C² (Ours, Triton)** | 3.5 | 601.8 | **15.1** | **61.3** | **682.0** | **18.9** |
 
-The two greedy loops of C² (per-frame anchor extraction and global
-coverage-diversity selection) run as Triton kernels on CUDA, one launch per
-loop. Set `C2_DISABLE_TRITON=1` to use the PyTorch reference loops instead.
+C² (Ours) is the paper setting with PyTorch loops. In C² (Ours, Triton), the
+two greedy loops (per-frame anchor extraction and global coverage-diversity
+selection) run as Triton kernels, one launch per loop, with the same selected
+tokens. This is the default on CUDA; set `C2_DISABLE_TRITON=1` to use the
+PyTorch loops instead.
 
 ## 📁 Repository Layout
 
