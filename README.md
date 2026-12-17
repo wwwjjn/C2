@@ -1,7 +1,7 @@
 # C²: Content-Aware Token Compression for Efficient Video LLMs (AAAI 2027)
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Paper-Coming%20Soon-8D1B12.svg" alt="Paper: coming soon">
+  <a href="https://arxiv.org/abs/2612.26061"><img src="https://img.shields.io/badge/arXiv-2612.26061-b31b1b.svg" alt="arXiv"></a>
   &nbsp;
   <a href="https://wwwjjn.github.io/C2-project-page/"><img src="https://img.shields.io/badge/Project-Page-2E8B57.svg" alt="Project page"></a>
   &nbsp;
@@ -250,4 +250,14 @@ attribution.
 
 ## 📜 Citation
 
-Citation information will be added when the paper is available.
+```bibtex
+@misc{nam2026c2contentawaretokencompression,
+      title={$C^2$: Content-Aware Token Compression for Efficient Video LLMs},
+      author={Joonsik Nam and Hyunbin Kim and Hyunwoo Yu and Kyeongbo Kong and Suk-Ju Kang},
+      year={2026},
+      eprint={2612.26061},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.26061},
+}
+```
