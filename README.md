@@ -1,6 +1,16 @@
 # C²: Content-Aware Token Compression for Efficient Video LLMs (AAAI 2027)
 
 <div align="center">
+  <a href="https://wwwjjn.github.io/Portfolio-joonsik/">Joonsik Nam</a><sup>1</sup>,
+  Hyunbin Kim<sup>1</sup>,
+  <a href="https://hyunwoo137.github.io/">Hyunwoo Yu</a><sup>1</sup>,
+  <a href="https://www.pnu-cvsp.com/members/kyeongbo-kong/">Kyeongbo Kong</a><sup>2†</sup>,
+  <a href="https://vids.sogang.ac.kr/?cat=13">Suk-Ju Kang</a><sup>1†</sup>
+  <br>
+  <sup>1</sup>Sogang University &nbsp;&nbsp; <sup>2</sup>Pusan National University &nbsp;&nbsp; <sup>†</sup>Corresponding authors
+</div>
+
+<div align="center">
   <a href="https://arxiv.org/abs/2612.26061"><img src="https://img.shields.io/badge/arXiv-2612.26061-b31b1b.svg" alt="arXiv"></a>
   &nbsp;
   <a href="https://wwwjjn.github.io/C2-project-page/"><img src="https://img.shields.io/badge/Project-Page-2E8B57.svg" alt="Project page"></a>
